@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студентам | Гатчинский государственный университет</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <div class="header-top">
+            <div class="header-left">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone-alt"></i> +7 (81371) 9-XX-XX</span>
+                    <span><i class="fas fa-envelope"></i> info@gatchinauniv.ru</span>
+                </div>
+            </div>
+            <div class="logo">
+                <i class="fas fa-landmark"></i>
+                <span class="university-name">Гатчинский государственный университет</span>
+            </div>
+            <div class="header-right">
+                <button class="auth-btn login-btn" id="loginBtn">Войти</button>
+                <button class="auth-btn register-btn" id="registerBtn">Регистрация</button>
+                <div class="user-greeting" style="display: none;"></div>
+                <button class="auth-btn logout-btn" id="logoutBtn" style="display: none;">Выйти</button>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li class="nav-item"><a href="index.html" class="nav-link">Главная</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">Об университете <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="detail.html?page=history"><i class="fas fa-scroll"></i> История</a>
+                        <a href="detail.html?page=structure"><i class="fas fa-building"></i> Структура</a>
+                        <a href="detail.html?page=vacancies"><i class="fas fa-briefcase"></i> Вакансии</a>
+                        <a href="detail.html?page=basic-info"><i class="fas fa-info-circle"></i> Основные сведения</a>
+                        <a href="detail.html?page=privacy"><i class="fas fa-shield-alt"></i> Политика ПД</a>
+                        <a href="detail.html?page=anticor"><i class="fas fa-gavel"></i> Противодействие коррупции</a>
+                    </div>
+                </li>
+                <li class="nav-item mega"><a href="applicants.html" class="nav-link">Абитуриенту <i class="fas fa-chevron-down"></i></a>
+                    <div class="mega-dropdown">
+                        <div class="mega-col"><h4>Приёмная комиссия</h4><a href="detail.html?page=admission"><i class="fas fa-envelope-open-text"></i> Приёмная комиссия</a><a href="detail.html?page=masters"><i class="fas fa-graduation-cap"></i> Магистратура</a><a href="detail.html?page=target"><i class="fas fa-handshake"></i> Целевое обучение</a><a href="detail.html?page=specialties"><i class="fas fa-book"></i> Специальности</a></div>
+                        <div class="mega-col"><h4>СПО & Аспирантура</h4><a href="detail.html?page=secondary"><i class="fas fa-school"></i> Среднее проф. образование</a><a href="detail.html?page=postgrad"><i class="fas fa-flask"></i> Аспирантура</a><a href="detail.html?page=paid"><i class="fas fa-ruble-sign"></i> Платное обучение</a><a href="detail.html?page=news"><i class="fas fa-newspaper"></i> Новости приёма</a></div>
+                        <div class="mega-col"><h4>Бакалавриат</h4><a href="detail.html?page=bachelor"><i class="fas fa-user-graduate"></i> Бакалавриат</a><a href="detail.html?page=additional"><i class="fas fa-chalkboard-user"></i> Доп. образование</a><a href="detail.html?page=dormitory"><i class="fas fa-bed"></i> Общежитие</a></div>
+                    </div>
+                </li>
+                <li class="nav-item mega"><a href="students.html" class="nav-link active">Студентам <i class="fas fa-chevron-down"></i></a>
+                    <div class="mega-dropdown" style="width:850px;">
+                        <div class="mega-col"><a href="detail.html?page=schedule"><i class="fas fa-calendar-alt"></i> Расписание</a><a href="detail.html?page=socialwork"><i class="fas fa-hands-helping"></i> Соц.-воспит. работа</a><a href="detail.html?page=departments"><i class="fas fa-chalkboard-user"></i> Кафедры</a><a href="detail.html?page=studentteams"><i class="fas fa-users"></i> Студотряды</a><a href="detail.html?page=military"><i class="fas fa-shield-alt"></i> Воинский учет</a></div>
+                        <div class="mega-col"><a href="detail.html?page=career"><i class="fas fa-briefcase"></i> Центр карьеры</a><a href="detail.html?page=methodical"><i class="fas fa-book-open"></i> Учебно-метод. отдел</a><a href="detail.html?page=library"><i class="fas fa-library"></i> Библиотека</a><a href="detail.html?page=payment"><i class="fas fa-credit-card"></i> Оплата обучения</a><a href="detail.html?page=studsovet"><i class="fas fa-comments"></i> Студсовет</a></div>
+                        <div class="mega-col"><a href="detail.html?page=academicleave"><i class="fas fa-file-alt"></i> Академотпуск</a><a href="detail.html?page=medical"><i class="fas fa-hospital-user"></i> Медцентр</a><a href="detail.html?page=faculties"><i class="fas fa-university"></i> Факультеты</a><a href="detail.html?page=legalclinic"><i class="fas fa-gavel"></i> Юрклиника</a><a href="detail.html?page=transfer"><i class="fas fa-exchange-alt"></i> Восстановление</a></div>
+                    </div>
+                </li>
+                <li class="nav-item mega"><a href="science.html" class="nav-link">Наука <i class="fas fa-chevron-down"></i></a>
+                    <div class="mega-dropdown">
+                        <div class="mega-col"><a href="detail.html?page=events"><i class="fas fa-chalkboard-user"></i> Научно-представительские мероприятия</a><a href="detail.html?page=projects_science"><i class="fas fa-trophy"></i> НИ проекты и конкурсы</a><a href="detail.html?page=student-science"><i class="fas fa-users"></i> Студ. научное сообщество</a></div>
+                        <div class="mega-col"><a href="detail.html?page=periodicals"><i class="fas fa-newspaper"></i> Периодические издания</a><a href="detail.html?page=research-dept"><i class="fas fa-flask"></i> НИ отдел</a><a href="detail.html?page=academic-council"><i class="fas fa-users-between"></i> Ученый совет</a></div>
+                    </div>
+                </li>
+                <li class="nav-item mega"><a href="projects.html" class="nav-link">Проекты <i class="fas fa-chevron-down"></i></a>
+                    <div class="mega-dropdown" style="width:900px;">
+                        <div class="mega-col"><a href="detail.html?page=profkadry"><i class="fas fa-chalkboard"></i> ПрофКадры47</a><a href="detail.html?page=child-camp"><i class="fas fa-campground"></i> Детский лагерь "Профессионал"</a><a href="detail.html?page=professionalitet"><i class="fas fa-industry"></i> Профессионалитет</a><a href="detail.html?page=heroes"><i class="fas fa-star-of-life"></i> Герои Команды47</a></div>
+                        <div class="mega-col"><a href="detail.html?page=studsreda"><i class="fas fa-comments"></i> СтудСреда47</a><a href="detail.html?page=cert-center"><i class="fas fa-certificate"></i> Центр сертификатов</a><a href="detail.html?page=career-center"><i class="fas fa-briefcase"></i> Базовый центр карьеры</a><a href="detail.html?page=service-learning"><i class="fas fa-hand-holding-heart"></i> Обучение служением</a></div>
+                        <div class="mega-col"><a href="detail.html?page=method-center"><i class="fas fa-chalkboard-user"></i> Региональный центр СПО</a><a href="detail.html?page=prof-accelerator"><i class="fas fa-rocket"></i> Проф-акселератор</a></div>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="contacts.html" class="nav-link">Контакты <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="detail.html?page=org"><i class="fas fa-building"></i> Контакты организации</a>
+                        <a href="detail.html?page=control"><i class="fas fa-balance-scale"></i> Контакты контролирующих органов</a>
+                        <a href="detail.html?page=requisites"><i class="fas fa-file-invoice"></i> Реквизиты</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero-mini">
+    <div class="container">
+        <h1>Студентам</h1>
+        <p>Всё для комфортного обучения и развития</p>
+    </div>
+</section>
+
+<div class="container page-content">
+    <div class="card-grid">
+        <div class="info-card" id="schedule"><i class="fas fa-calendar-alt"></i><h3>Расписание занятий</h3><p>Электронное расписание доступно в личном кабинете студента. Актуальные изменения — в мобильном приложении.</p><a href="detail.html?page=schedule" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="socialwork"><i class="fas fa-hands-helping"></i><h3>Отдел социально-воспитательной работы</h3><p>Стипендии, материальная помощь, психологическая поддержка, организация мероприятий.</p><a href="detail.html?page=socialwork" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="departments"><i class="fas fa-chalkboard-user"></i><h3>Кафедры</h3><p>Список кафедр: Высшая математика, Физика, Экономика, Программирования, Дизайна и другие.</p><a href="detail.html?page=departments" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="studentteams"><i class="fas fa-users"></i><h3>Движение студенческих отрядов</h3><p>Стройотряды, педагогические, сервисные отряды. Работа по всей России.</p><a href="detail.html?page=studentteams" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="military"><i class="fas fa-shield-alt"></i><h3>Воинский учет</h3><p>Отсрочка от армии для очников, военная кафедра, подготовка офицеров запаса.</p><a href="detail.html?page=military" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="career"><i class="fas fa-briefcase"></i><h3>Центр карьеры</h3><p>Стажировки в крупнейших компаниях, ярмарки вакансий, тренинги по трудоустройству.</p><a href="detail.html?page=career" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="methodical"><i class="fas fa-book-open"></i><h3>Учебно-методический отдел</h3><p>График учебного процесса, справки, зачетные книжки, академические справки.</p><a href="detail.html?page=methodical" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="library"><i class="fas fa-library"></i><h3>Библиотека</h3><p>Фонд > 1 млн книг, доступ к Scopus, Web of Science, электронная библиотека 24/7.</p><a href="detail.html?page=library" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="payment"><i class="fas fa-credit-card"></i><h3>Оплатить обучение</h3><p>Онлайн-оплата на сайте, рассрочка, материнский капитал, налоговый вычет.</p><a href="detail.html?page=payment" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="studsovet"><i class="fas fa-comments"></i><h3>Студенческий совет</h3><p>Представительство студентов, проекты, клубы, инициативное бюджетирование.</p><a href="detail.html?page=studsovet" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="academicleave"><i class="fas fa-file-alt"></i><h3>Академический отпуск</h3><p>Оформление по уважительным причинам (болезнь, семейные обстоятельства).</p><a href="detail.html?page=academicleave" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="medical"><i class="fas fa-hospital-user"></i><h3>Медицинский центр</h3><p>Профилактические осмотры, вакцинация, стоматология, психотерапевт.</p><a href="detail.html?page=medical" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="faculties"><i class="fas fa-university"></i><h3>Факультеты</h3><p>Факультеты: ИТ, Бизнеса, Естественных наук, Гуманитарный, Инженерный, Медицинский.</p><a href="detail.html?page=faculties" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="legalclinic"><i class="fas fa-gavel"></i><h3>Юридическая клиника</h3><p>Бесплатные консультации студентов и граждан по правовым вопросам.</p><a href="detail.html?page=legalclinic" class="btn-sm">Подробнее</a></div>
+        <div class="info-card" id="transfer"><i class="fas fa-exchange-alt"></i><h3>Восстановление и перевод</h3><p>Порядок перевода из другого вуза, восстановление после отчисления.</p><a href="detail.html?page=transfer" class="btn-sm">Подробнее</a></div>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-landmark"></i>
+                <span>Гатчинский государственный университет</span>
+                <p>Образование, наука, инновации</p>
+                <div class="social-links">
+                    <a href="#" aria-label="VK"><i class="fab fa-vk"></i></a>
+                    <a href="#" aria-label="MAX"><i class="fas fa-globe"></i></a>
+                    <a href="#" aria-label="Rutube"><i class="fas fa-video"></i></a>
+                </div>
+            </div>
+            <div><h4 style="color:var(--bright-gold);">Контакты</h4><p><i class="fas fa-map-marker-alt"></i> Гатчина, ул. Рощинская, 5</p><p><i class="fas fa-phone"></i> +7 (81371) 9-XX-XX</p><p><i class="fas fa-envelope"></i> info@gatchinauniv.ru</p></div>
+            <div><h4 style="color:var(--bright-gold);">Часы работы</h4><p>Пн-Пт: 9:00 – 18:00</p><p>Сб: 10:00 – 14:00</p></div>
+        </div>
+        <div class="footer-bottom">© 2026 Гатчинский государственный университет. Все права защищены.</div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
